@@ -1,0 +1,377 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lalezar&family=Poppins:wght@700&family=Rubik:ital,wght@0,300..900;1,300..900&family=Ubuntu:wght@700&display=swap');
+/* ...................................... */
+
+
+
+
+
+* {
+    padding: 0;
+    margin: 0;
+    scroll-behavior: smooth;
+}
+
+/* display: none; */
+:root {
+    --color-primary: #D62828;
+    /* أحمر طماطم */
+    --color-secondary: #F77F00;
+    /* أصفر جبن */
+    --color-accent: #2A9D8F;
+    /* أخضر خس */
+    --color-background: #FFF8F0;
+    /* خلفية فاتحة */
+    --color-footer: #8D6E63;
+    /* بني خبز */
+    --color-text: #333333;
+    /* رمادي داكن */
+
+}
+
+body {
+    background: linear-gradient(to left, gray 70%, rgb(175, 175, 175));
+    color: #333333;
+    font-family: "Poppins", sans-serif;
+    font-weight: bolder;
+    height: 100vh;
+    position: relative;
+
+}
+
+/* body finsh */
+
+.width {
+    list-style-type: circle red;
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    font-size: 14px;
+}
+
+.welcome {
+    color: white;
+    list-style-type: disc;
+}
+
+.welcome:hover {
+    color: rgb(255, 136, 0);
+}
+
+.Flo:hover {
+    color: green;
+
+}
+
+.ahmed:hover {
+    color: green;
+}
+
+.hidden-we {
+    background: rgb(0, 0, 0);
+    width: 300px;
+    border-radius: 10px;
+    height: 420px;
+    z-index: 999;
+    position: absolute;
+    top: 70px;
+    left: 977px;
+    display: none;
+    transition: 0.5s;
+
+}
+
+.hide-we.we {
+    background: rgb(0, 0, 0);
+    width: 300px;
+    border-radius: 10px;
+    height: 420px;
+    z-index: 999;
+    display: block;
+    position: absolute;
+    top: 70px;
+    left: 977px;
+    transition: 0.5s;
+
+}
+
+/* end of about we */
+
+.container {
+    width: 100%;
+}
+
+/* header and son */
+.hide-ul {
+    display: none;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background: #D62828;
+    color: white;
+    text-align: center;
+    height: 70px;
+    border-bottom: 1px solid black;
+}
+
+ul {
+    cursor: pointer;
+    margin: 4px 10px;
+    display: flex;
+    gap: 40px;
+    padding: 20px;
+}
+
+ul li {
+    list-style: none;
+    transition: 0.2s;
+}
+
+ul li a {
+    text-decoration: none;
+    color: white;
+
+
+}
+
+.active {
+    cursor: pointer;
+}
+
+ul li a:hover {
+    color: #f79c00;
+    text-shadow: 1px 1px 1px black;
+}
+
+ul li:hover {
+    transform: scale(1.15);
+}
+
+.logo {
+    cursor: pointer;
+    width: 70px;
+    height: 70px;
+    margin-top: 7px;
+    transition: 0.5s;
+}
+
+.logo:hover {
+    transform: scale(1.15);
+}
+
+/* end of header */
+
+.para {
+    margin: 50px 40px;
+    width: 40%;
+
+}
+
+.para h2 {
+    text-transform: uppercase;
+}
+
+.para p {
+    color: white;
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+.para h2 {
+    color: #F77F00;
+}
+
+.para p:hover {
+    transform: scale(1.13);
+    color: rgba(255, 255, 255, 0.659);
+}
+
+
+
+
+
+
+
+/* review */
+.review {
+
+    position: absolute;
+    top: 400px;
+}
+
+.review img {
+    cursor: pointer;
+    border-radius: 7px;
+    border: 2px solid rgb(255, 255, 255);
+    margin: 0 59px;
+    transition: 0.1s;
+}
+
+.review img:hover {
+    transform: scale(1.12);
+    box-shadow: 5px 0px 9px rgb(0, 0, 0);
+}
+
+.img1 {
+    width: 300px;
+    height: 300px;
+
+
+}
+
+.img2 {
+    width: 300px;
+    height: 300px;
+}
+
+.img3 {
+    width: 300px;
+    height: 300px;
+}
+
+/* div of res */
+
+
+.res-data {
+    background: black;
+    width: 100%;
+    height: 400px;
+    position: absolute;
+    top: 900px;
+
+}
+
+ul li {
+    color: rgb(0, 156, 23);
+}
+
+.face {
+    color: blue;
+}
+
+.burger{
+    display: none;
+}
+
+
+.id-about{
+    display: none;
+}
+
+
+/* responsive */
+
+
+
+
+
+
+
+
+
+
+/* ..................................................................................................... */
+
+@media (max-width: 487px) {
+
+    /* header part */
+    body {
+        position: relative;
+        overflow: hidden;
+    }
+
+     .hide-ul   {
+        margin-top: 20px;
+        display: none;
+
+    }
+
+    .hide-ul li {
+        margin: 30px 0;
+    }
+
+    .burger {
+        display: block;
+        margin: 14px 0;
+       
+        
+        font-size: 19px;
+    }
+
+    .nav {
+
+        background: #bb0000;
+        height: 200px;
+    }
+
+    .logo {
+        width: 50px;
+        height: 50px;
+    }
+
+    header {
+
+        height: 50px;
+    }
+    .ul{
+        display: none;
+    }
+    .id-about{
+        background: #000000a7;
+        height: 300px;
+        width: 100%;
+        position: absolute;
+        top: 250px;
+        z-index: 999;
+
+
+    }
+
+    /* image part of review */
+    .review img {
+        width: 150px;
+        height: 150px;
+        position: absolute;
+
+    }
+
+    .img1 {
+        top: 200px;
+        left: 85px;
+    }
+
+    .img2 {
+        left: 85px;
+        bottom: -10px;
+    }
+
+    .img3 {
+        left: 85px;
+        top: 30px;
+    }
+
+    /* para part */
+
+
+    /*part hidden about we  */
+    .hidden-we {
+        position: absolute;
+        top: 200px;
+        left: 1000px;
+    }
+    /* about we */
+    #about-we{
+        display: flex;
+        flex-direction: column;
+    }
+    #about-we #welcome{
+        color: white;
+        
+    }
+    #about-we #flo{
+        color: green;
+    }
+
+}
